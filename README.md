@@ -1,6 +1,6 @@
 # ☕ Coffee Sales Analysis & Interactive Excel Dashboard
 
-![Coffee Sales Dashboard](Dashboard_CoffeeOrderProject.png)
+<img src="https://github.com/user-attachments/assets/97416620-d7ae-4dd9-b431-36ff9daf7944" width="100%" alt="Coffee Sales Dashboard" />
 
 ## 📌 Project Overview
 This project presents an end-to-end Data Analysis solution for a retail **Coffee Sales Dataset** using **Microsoft Excel**. The primary goal is to transform raw sales, customer, and product data into actionable business insights and visualize key metrics through an **Interactive Dynamic Dashboard**.
